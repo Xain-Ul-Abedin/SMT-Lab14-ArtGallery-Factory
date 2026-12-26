@@ -1,0 +1,10 @@
+﻿=====================================================================
+  ONLINE ART GALLERY - FACTORY DESIGN PATTERN (LAB 14)
+=====================================================================
+
+  [EMAIL]    To: collector@artgallery.pk | Message: Your order #9001 has been confirmed.
+  [SMS]      To: +92-300-1234567 | Message: Artwork 'Monsoon Horizon' has been shipped.
+  [WHATSAPP] To: +92-321-7654321 | Message: Artist submission 'Lahore Dusk' is APPROVED.
+
+[Unsupported Channel Guard Test]
+  Caught expected exception: Unsupported notification channel: 'FAX'
